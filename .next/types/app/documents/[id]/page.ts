@@ -1,4 +1,4 @@
-// File: C:\Users\Rohit\OneDrive\Desktop\my projects\Assigment\frontend\app\documents\[id]\page.tsx
+// File: C:\Users\R\Desktop\Work\FastApi-Practice\Leagal-document-timeline-frontend\app\documents\[id]\page.tsx
 import * as entry from '../../../../../app/documents/[id]/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

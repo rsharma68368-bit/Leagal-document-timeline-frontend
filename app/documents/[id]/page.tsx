@@ -82,19 +82,22 @@ export default function DocumentDetailPage() {
   }
 
   return (
-    <div className="min-h-screen bg-background">
-      <header className="border-b">
-        <div className="container flex h-14 items-center gap-4 px-4">
-          <Button variant="ghost" size="sm" asChild>
-            <Link href="/dashboard" className="flex items-center gap-1">
+    <div className="min-h-screen min-h-[100dvh] bg-background">
+      <header className="sticky top-0 z-10 border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80">
+        <div className="container mx-auto flex h-14 max-w-4xl items-center gap-4 px-4 sm:px-6 lg:px-8">
+          <Link href="/dashboard" className="font-semibold tracking-tight text-foreground">
+            Document OS
+          </Link>
+          <Button variant="ghost" size="sm" asChild className="gap-1.5">
+            <Link href="/dashboard">
               <ArrowLeft className="h-4 w-4" />
-              Dashboard
+              <span className="hidden sm:inline">Back to</span> Dashboard
             </Link>
           </Button>
         </div>
       </header>
 
-      <main className="container mx-auto max-w-2xl px-4 py-8">
+      <main className="container mx-auto max-w-2xl px-4 py-6 sm:px-6 sm:py-8 lg:px-8 lg:py-10">
         {loading && !document ? (
           <div className="flex flex-col items-center justify-center py-16">
             <Loader2 className="h-10 w-10 animate-spin text-primary" />

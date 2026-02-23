@@ -81,3 +81,14 @@ export async function fetchTimeline(documentId: string): Promise<TimelineRespons
   const { data } = await api.get<TimelineResponse>(`/api/documents/${documentId}/timeline`);
   return data;
 }
+
+/**
+ * Download document file. Backend should respond with the file (e.g. GET /api/documents/:id/download).
+ * Returns blob; caller can create object URL and trigger download.
+ */
+export async function downloadDocument(documentId: string): Promise<Blob> {
+  const { data } = await api.get<Blob>(`/api/documents/${documentId}/download`, {
+    responseType: "blob",
+  });
+  return data;
+}
